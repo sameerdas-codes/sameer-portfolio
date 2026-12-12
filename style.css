@@ -663,7 +663,7 @@ textarea:focus-visible {
 .projects-section {
   position: relative;
   isolation: isolate;
-  padding: 90px 0;
+  padding: 55px 0 90px;
   overflow: hidden;
   background:
     radial-gradient(
@@ -1027,7 +1027,7 @@ textarea:focus-visible {
 
 @media (max-width: 760px) {
   .projects-section {
-    padding: 65px 0;
+    padding: 45px 0 65px;
   }
 
   .projects-container {
@@ -1064,7 +1064,7 @@ textarea:focus-visible {
 
 @media (max-width: 480px) {
   .projects-section {
-    padding: 55px 0;
+    padding: 40px 0 55px;
   }
 
   .projects-container {
